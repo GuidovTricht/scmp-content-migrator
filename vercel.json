@@ -1,0 +1,14 @@
+{
+    "headers": [
+      {
+        "source": "/(.*)",
+        "headers": [
+          {
+            "key": "Content-Security-Policy",
+            "value": "frame-ancestors https://marketplace-app.sitecorecloud.io/ https://pages.sitecorecloud.io/ https://xmapps.sitecorecloud.io/"
+          }
+        ]
+      }
+    ]
+  }
+  
